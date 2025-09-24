@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>💖 Feliz 15 Meses 💖</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Encabezado -->
+  <header>
+    <h1>💖 Feliz 17 Meses 💖</h1>
+    <p>Romi & Lucas</p>
+  </header>
+
+  <!-- Contador de tiempo juntos -->
+  <section class="contador">
+    Hemos estado juntos por <span id="tiempo"></span>
+  </section>
+
+  <!-- Galería de fotos -->
+  <section class="galeria">
+    <img src="img/foto1.jpg" alt="Foto">
+    <img src="img/foto2.jpg" alt="Foto">
+    <img src="img/foto3.jpg" alt="Foto">
+    <img src="img/foto4.jpg" alt="Foto">
+    <img src="img/foto5.jpg" alt="Foto">
+    <img src="img/foto6.jpg" alt="Foto">
+    <img src="img/foto7.jpg" alt="Foto">
+    <img src="img/foto8.jpg" alt="Foto">
+    <img src="img/foto9.jpg" alt="Foto">
+  </section>
+
+  <!-- Mensaje especial -->
+  <section class="mensaje">
+    <h2>💌 Para mi niño hermoso ❤️‍🩹🥺🌷💌</h2>
+    <p>
+      primeramente quisiera agradecerte por todo lo que has hecho por mi,
+      gracias apoyarme, por ayudarme, por quererme tal como soy,
+      aunq me andes aguantando ahre jsjsjs🥺❤️‍🩹te amo mucho lo sabes,
+      eres muy especial para mi🥺❤️‍🩹😍 aun me acuerdo el primer dia que hablamos 😜
+      y las veces que te rechaze, me disuclpo x eso🥺casi te pierdo jsjss pero aun asi,
+      eres lo mejor que me pudo pasar en esta vida🥺❤️‍🩹🌷💐eres mi mundo entero,
+      el que me da alegrias, tristesas, felicidad, llantoy todo 💐🥺❤️‍🩹
+      ya en estos meses me demuestras que eres el mejor hombre del mundo🥺❤️‍🩹
+      y sobre todo que seras un buen padre🥺❤️‍🩹se que te lastime mucho,
+      dije cosas sin pensar, o por provocarte😔me arrepiento mucho de haberte lastimado😔
+      no soy buena persona, pero tampoco soy mala😔❤️‍🩹ojala me puedas perdonar por todo el daño que te hice😔💐
+      y bueno en esta tan fecha conoci al niño que cambio mi vida❤️‍🩹🥺
+      te amo lucas🥺❤️‍🩹y feliz 15 meses mi amor😍🥺❤️‍🩹
+      quien iva a pensar que llegariamos hasta tan lejos,y aun nos falta mas,
+       me debes muchas cosas ahre jsjsjs🥺❤️‍🩹 toma mi amor,flores para ti💐🌷😜
+       algun dia te las dare si?🥺❤️‍🩹muaaaaaaaa te amooooo❤️‍🩹🥺🌷
+       FELIZZZZZ 15 MESESSSSSSSS MI AMORR🥺❤️‍🩹💐😭💕
+    </p>
+  </section>
+
+  <!-- Pie de página -->
+  <footer>
+    Con todo mi amor, Romi 💖
+  </footer>
+
+  <!-- Script para contador -->
+  <script>
+    // Fecha de inicio (ejemplo: 2023-06-06)
+    const inicio = new Date("2023-06-06T00:00:00");
+    function actualizarTiempo() {
+      const ahora = new Date();
+      const diff = ahora - inicio;
+
+      const dias = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const horas = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutos = Math.floor((diff / (1000 * 60)) % 60);
+
+      document.getElementById("tiempo").textContent =
+        `${dias} días, ${horas} horas y ${minutos} minutos 💕`;
+    }
+    actualizarTiempo();
+    setInterval(actualizarTiempo, 60000);
+  </script>
+</body>
+</html>
